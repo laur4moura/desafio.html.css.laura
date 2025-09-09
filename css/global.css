@@ -1,0 +1,24 @@
+
+:root{
+    --cor-lilas-claro:#9575CD;
+    --cor-lilas-escuro:#673AB7;
+    --cor-branco:#ffff;
+    --tamanho-fonte-sm: 12px;
+    --tamanho-fonte-md: 14px;
+}
+
+@font-face {
+    font-family: Shadows Into-light, cursive;
+    src:  url(//fonts.googleapis.com/css2?family=Shadows+Into+Light&display=swap);
+}
+
+
+p{
+    font-size:14px;
+}
+
+@media (max-width: 320px) {
+    input, .resultado {
+      width: 100%
+    }
+}
